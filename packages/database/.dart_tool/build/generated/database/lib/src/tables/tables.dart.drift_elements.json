@@ -1,0 +1,1 @@
+{"valid_import":true,"imports":[{"uri":"package:database/src/tables/chat.dart","transitive":true},{"uri":"package:database/src/tables/message.dart","transitive":true},{"uri":"package:database/src/tables/user.dart","transitive":true}],"elements":[]}

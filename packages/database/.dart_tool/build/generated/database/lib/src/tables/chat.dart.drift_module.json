@@ -1,0 +1,310 @@
+{
+  "elements": {
+    "chat_members": {
+      "id": {
+        "library_uri": "package:database/src/tables/chat.dart",
+        "name": "chat_members"
+      },
+      "declaration": {
+        "source_uri": "package:database/src/tables/chat.dart",
+        "offset": 152,
+        "name": "ChatMembers"
+      },
+      "references": [
+        {
+          "library_uri": "package:database/src/tables/chat.dart",
+          "name": "chats"
+        },
+        {
+          "library_uri": "package:database/src/tables/user.dart",
+          "name": "users"
+        },
+        {
+          "library_uri": "package:database/src/tables/message.dart",
+          "name": "messages"
+        }
+      ],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "chat_id",
+          "nameInDart": "chatId",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 197,
+            "name": "chatId"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "foreign_key",
+              "column": {
+                "table": {
+                  "library_uri": "package:database/src/tables/chat.dart",
+                  "name": "chats"
+                },
+                "name": "uuid"
+              },
+              "onUpdate": null,
+              "onDelete": null,
+              "initiallyDeferred": false
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "user_id",
+          "nameInDart": "userId",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 259,
+            "name": "userId"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "foreign_key",
+              "column": {
+                "table": {
+                  "library_uri": "package:database/src/tables/user.dart",
+                  "name": "users"
+                },
+                "name": "uuid"
+              },
+              "onUpdate": null,
+              "onDelete": null,
+              "initiallyDeferred": false
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": true,
+          "nameInSql": "last_read_message_id",
+          "nameInDart": "lastReadMessageId",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 321,
+            "name": "lastReadMessageId"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "foreign_key",
+              "column": {
+                "table": {
+                  "library_uri": "package:database/src/tables/message.dart",
+                  "name": "messages"
+                },
+                "name": "uuid"
+              },
+              "onUpdate": null,
+              "onDelete": null,
+              "initiallyDeferred": false
+            }
+          ],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": {
+        "target_class": {
+          "elements": [
+            {
+              "lexeme": "ChatMember",
+              "import_uri": "package:models/src/chat_member.dart"
+            }
+          ]
+        },
+        "target_type": 0,
+        "constructor": "new",
+        "is_async_factory": false,
+        "positional": [],
+        "named": {
+          "chatId": "chat_id",
+          "userId": "user_id",
+          "lastReadMessageId": "last_read_message_id"
+        },
+        "getters": {
+          "chat_id": "chatId",
+          "user_id": "userId",
+          "last_read_message_id": "lastReadMessageId"
+        },
+        "generate_insertable": false
+      },
+      "table_constraints": [
+        {
+          "type": "primary_key",
+          "columns": [
+            "chat_id",
+            "user_id"
+          ]
+        }
+      ],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "ChatMembers",
+      "row_class_name": "ChatMember",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    },
+    "chats": {
+      "id": {
+        "library_uri": "package:database/src/tables/chat.dart",
+        "name": "chats"
+      },
+      "declaration": {
+        "source_uri": "package:database/src/tables/chat.dart",
+        "offset": 488,
+        "name": "Chats"
+      },
+      "references": [],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "uuid",
+          "nameInDart": "uuid",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 527,
+            "name": "uuid"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "dateTime"
+          },
+          "nullable": false,
+          "nameInSql": "created_at",
+          "nameInDart": "createdAt",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 566,
+            "name": "createdAt"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": true,
+          "nameInSql": "title",
+          "nameInDart": "title",
+          "declaration": {
+            "source_uri": "package:database/src/tables/chat.dart",
+            "offset": 610,
+            "name": "title"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": {
+        "target_class": {
+          "elements": [
+            {
+              "lexeme": "Chat",
+              "import_uri": "package:models/src/chat.dart"
+            }
+          ]
+        },
+        "target_type": 1,
+        "constructor": "new",
+        "is_async_factory": false,
+        "positional": [],
+        "named": {
+          "uuid": "uuid",
+          "createdAt": "created_at",
+          "title": "title"
+        },
+        "getters": {
+          "uuid": "uuid",
+          "created_at": "createdAt",
+          "title": "title"
+        },
+        "generate_insertable": false
+      },
+      "table_constraints": [
+        {
+          "type": "primary_key",
+          "columns": [
+            "uuid"
+          ]
+        }
+      ],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "Chats",
+      "row_class_name": "Chat",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:models/models.dart",
+    "package:database/src/tables/user.dart",
+    "package:database/src/tables/message.dart"
+  ]
+}

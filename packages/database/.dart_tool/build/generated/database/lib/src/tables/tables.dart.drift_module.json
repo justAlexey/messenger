@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:database/src/tables/chat.dart",
+    "package:database/src/tables/message.dart",
+    "package:database/src/tables/user.dart"
+  ]
+}

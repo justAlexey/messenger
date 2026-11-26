@@ -1,0 +1,65 @@
+{
+  "elements": {
+    "ClientDatabase": {
+      "id": {
+        "library_uri": "package:database/src/client_database.dart",
+        "name": "ClientDatabase"
+      },
+      "declaration": {
+        "source_uri": "package:database/src/client_database.dart",
+        "offset": 304,
+        "name": "ClientDatabase"
+      },
+      "references": [
+        {
+          "library_uri": "package:database/src/tables/user.dart",
+          "name": "users"
+        },
+        {
+          "library_uri": "package:database/src/tables/chat.dart",
+          "name": "chats"
+        },
+        {
+          "library_uri": "package:database/src/tables/chat.dart",
+          "name": "chat_members"
+        },
+        {
+          "library_uri": "package:database/src/tables/message.dart",
+          "name": "messages"
+        }
+      ],
+      "type": "database",
+      "tables": [
+        {
+          "library_uri": "package:database/src/tables/user.dart",
+          "name": "users"
+        },
+        {
+          "library_uri": "package:database/src/tables/chat.dart",
+          "name": "chats"
+        },
+        {
+          "library_uri": "package:database/src/tables/chat.dart",
+          "name": "chat_members"
+        },
+        {
+          "library_uri": "package:database/src/tables/message.dart",
+          "name": "messages"
+        }
+      ],
+      "views": [],
+      "includes": [],
+      "queries": [],
+      "schema_version": 1,
+      "daos": [],
+      "has_constructor_arg": true
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:drift/native.dart",
+    "package:models/models.dart",
+    "package:database/src/tables/tables.dart",
+    "package:database/src/utils/json_converter.dart"
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "elements": {
+    "users": {
+      "id": {
+        "library_uri": "package:database/src/tables/user.dart",
+        "name": "users"
+      },
+      "declaration": {
+        "source_uri": "package:database/src/tables/user.dart",
+        "offset": 105,
+        "name": "Users"
+      },
+      "references": [],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "uuid",
+          "nameInDart": "uuid",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 144,
+            "name": "uuid"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "user_name",
+          "nameInDart": "userName",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 179,
+            "name": "userName"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "unique"
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "dateTime"
+          },
+          "nullable": false,
+          "nameInSql": "created_at",
+          "nameInDart": "createdAt",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 231,
+            "name": "createdAt"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": true,
+          "nameInSql": "display_name",
+          "nameInDart": "displayName",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 275,
+            "name": "displayName"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": {
+        "target_class": {
+          "elements": [
+            {
+              "lexeme": "User",
+              "import_uri": "package:models/src/user.dart"
+            }
+          ]
+        },
+        "target_type": 0,
+        "constructor": "new",
+        "is_async_factory": false,
+        "positional": [],
+        "named": {
+          "uuid": "uuid",
+          "userName": "user_name",
+          "createdAt": "created_at",
+          "displayName": "display_name"
+        },
+        "getters": {
+          "uuid": "uuid",
+          "user_name": "userName",
+          "created_at": "createdAt",
+          "display_name": "displayName"
+        },
+        "generate_insertable": false
+      },
+      "table_constraints": [
+        {
+          "type": "primary_key",
+          "columns": [
+            "uuid"
+          ]
+        }
+      ],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "Users",
+      "row_class_name": "User",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    },
+    "user_records": {
+      "id": {
+        "library_uri": "package:database/src/tables/user.dart",
+        "name": "user_records"
+      },
+      "declaration": {
+        "source_uri": "package:database/src/tables/user.dart",
+        "offset": 398,
+        "name": "UserRecords"
+      },
+      "references": [
+        {
+          "library_uri": "package:database/src/tables/user.dart",
+          "name": "users"
+        }
+      ],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "user_id",
+          "nameInDart": "userId",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 443,
+            "name": "userId"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [
+            {
+              "type": "foreign_key",
+              "column": {
+                "table": {
+                  "library_uri": "package:database/src/tables/user.dart",
+                  "name": "users"
+                },
+                "name": "uuid"
+              },
+              "onUpdate": null,
+              "onDelete": "cascade",
+              "initiallyDeferred": false
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "password_hash",
+          "nameInDart": "passwordHash",
+          "declaration": {
+            "source_uri": "package:database/src/tables/user.dart",
+            "offset": 540,
+            "name": "passwordHash"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": null,
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": {
+        "target_class": {
+          "elements": [
+            {
+              "lexeme": "UserRecord",
+              "import_uri": "package:models/src/user_record.dart"
+            }
+          ]
+        },
+        "target_type": 1,
+        "constructor": "new",
+        "is_async_factory": false,
+        "positional": [],
+        "named": {
+          "userId": "user_id",
+          "passwordHash": "password_hash"
+        },
+        "getters": {
+          "user_id": "userId",
+          "password_hash": "passwordHash"
+        },
+        "generate_insertable": false
+      },
+      "table_constraints": [
+        {
+          "type": "primary_key",
+          "columns": [
+            "user_id"
+          ]
+        }
+      ],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "UserRecords",
+      "row_class_name": "UserRecord",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:models/server_models.dart"
+  ]
+}
