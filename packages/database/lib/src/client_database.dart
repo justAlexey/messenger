@@ -23,7 +23,7 @@ class ClientDatabase extends _$ClientDatabase {
   @override
   MigrationStrategy get migration => MigrationStrategy(
     onCreate: (Migrator m) async {
-      m.createAll();
+      await m.createAll();
     },
   );
 }

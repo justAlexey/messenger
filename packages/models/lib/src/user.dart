@@ -14,8 +14,8 @@ abstract class User with _$User {
   }) = _User;
 
   factory User.create({required String userName, String? displayName}) => User(
-    uuid: Uuid().v4(),
-    createdAt: DateTime.now(),
+    uuid: const Uuid().v7(),
+    createdAt: DateTime.now().toUtc(),
     userName: userName,
     displayName: displayName,
   );

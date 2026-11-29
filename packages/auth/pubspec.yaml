@@ -12,8 +12,8 @@ environment:
 # Add regular dependencies here.
 dependencies:
   models: any
-  database: any
   repositories: any
+  bcrypt: ^1.2.0
   # path: ^1.9.0
 
 dev_dependencies:

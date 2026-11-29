@@ -47,7 +47,7 @@
       "name": "auth",
       "version": "1.0.0",
       "dependencies": [
-        "database",
+        "bcrypt",
         "models",
         "repositories"
       ],
@@ -306,6 +306,11 @@
         "json_annotation",
         "meta"
       ]
+    },
+    {
+      "name": "bcrypt",
+      "version": "1.2.0",
+      "dependencies": []
     },
     {
       "name": "flutter_lints",
@@ -984,6 +989,15 @@
       ]
     },
     {
+      "name": "intl",
+      "version": "0.20.3",
+      "dependencies": [
+        "clock",
+        "meta",
+        "path"
+      ]
+    },
+    {
       "name": "flutter_localizations",
       "version": "0.0.0",
       "dependencies": [
@@ -993,12 +1007,13 @@
       ]
     },
     {
-      "name": "intl",
-      "version": "0.20.3",
+      "name": "cupertino_ui",
+      "version": "1.1.7",
       "dependencies": [
-        "clock",
-        "meta",
-        "path"
+        "collection",
+        "flutter",
+        "flutter_localizations",
+        "intl"
       ]
     },
     {
@@ -1178,16 +1193,6 @@
         "collection",
         "meta",
         "pub_semver"
-      ]
-    },
-    {
-      "name": "cupertino_ui",
-      "version": "1.1.7",
-      "dependencies": [
-        "collection",
-        "flutter",
-        "flutter_localizations",
-        "intl"
       ]
     }
   ],
